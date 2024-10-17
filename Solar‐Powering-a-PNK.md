@@ -2,7 +2,7 @@ The core components of an off-grid solar system include the photovoltaic (PV) pa
 
 [insert basic schematic]
 
-![Basic off-grid solar system](/assets/basicsolar.drawio.png)
+![Basic off-grid solar system](pnk/assets/basicsolar.drawio.png)
 
 Warning: When connecting the components of a solar system, always connect the batteries to the charge controller first, before connecting the PV panel. This ensures the charge controller is properly configured to the battery’s voltage and avoids potential damage to the system.
 
