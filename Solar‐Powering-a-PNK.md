@@ -9,7 +9,7 @@ This 200W/24V solar power system designed by the knowledgeable team at The Point
 
 For a spreadsheet B.O.M. [click here](https://docs.google.com/spreadsheets/d/1xSJbVjWczSOmo7J0db2pSZprhCdbAqFFbiG3Eov82jU/edit?gid=0#gid=0).
 
-![PNK off-grid solar system](https://github.com/Community-Tech-Lab/PNK/blob/main/assets/basicsolar.drawio.png)
+![PNK off-grid solar system](https://github.com/Community-Tech-Lab/PNK/blob/main/assets/pnk-solar.png)
 
 Different locations and varying networking equipment needs may require adjustments to components, such as PV panel size, battery capacity, and charge controller specifications, to ensure optimal performance and system reliability under specific environmental and operational conditions.
 
