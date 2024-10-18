@@ -6,7 +6,7 @@ The core components of an off-grid solar system include the photovoltaic (PV) pa
 <br>
 
 > [!WARNING]
-> Warning: When connecting the components of a solar system, always connect the batteries to the charge controller first, before connecting the PV panel. This ensures the charge controller is properly configured to the battery’s voltage and avoids potential damage to the system.
+> **Warning:** _When connecting the components of a solar system, always connect the batteries to the charge controller first, before connecting the PV panel. This ensures the charge controller is properly configured to the battery’s voltage and avoids potential damage to the system._
 
 This 200W/24V solar power system designed by the knowledgeable team at [The Point CDC](https://www.thepoint.org/hpcn), in the Bronx, NY, powers the Community Tech Lab Portable Network Kit (PNK) using tailored components to match the specific environmental conditions of Brooklyn, NY. This system accounts for factors such as peak sun hours, system autonomy, and efficient battery configurations, ensuring reliable off-grid connectivity. With a charge controller, PV panel, and precisely calculated battery capacity and system draw, it is designed to provide power to the PNK for 24 hours, even under minimum peak sun hours in New York. This setup powers specific equipment, including the Mikrotik hEX PoE, Nanobeam, AC Mesh, and RaspberryPi 5. 
 
