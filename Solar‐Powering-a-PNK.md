@@ -33,7 +33,8 @@ Top-down wiring diagram of a flexible PV system design, where the Portable Netwo
 
 For a spreadsheet B.O.M. [**click here**](https://docs.google.com/spreadsheets/d/1xSJbVjWczSOmo7J0db2pSZprhCdbAqFFbiG3Eov82jU/edit?gid=0#gid=0).
 
-Different locations and varying networking equipment needs may require adjustments to components, such as PV panel size, battery capacity, and charge controller specifications, to ensure optimal performance and system reliability under specific environmental and operational conditions.
+> [!IMPORTANT]
+> Different locations and varying networking equipment needs may require adjustments to components, such as PV panel size, battery capacity, and charge controller specifications, to ensure optimal performance and system reliability under specific environmental and operational conditions.
 
 For specific expertise and collaboration on designing and implementing solar-powered systems, please reach out to Jonathan Berenguer and Gilberto Romero at the [Hunts Point Community Network](https://www.thepoint.org/hpcn).  
 
