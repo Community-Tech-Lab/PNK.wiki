@@ -31,7 +31,7 @@ To calculate voltage losses over distance, you can use [this calculator](https:/
 <div align="center"><img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/twoenc.png" alt="PNK off-grid solar system (split unit)" width="600" /></div>
 <div align="center"><sub>PV system wiring diagram #2. In this design the PNK is enclosed in a separate enclosure.</sub></div>
 
-Click here for a [**Bill Of Materials (B.O.M.)**](https://docs.google.com/spreadsheets/d/1xSJbVjWczSOmo7J0db2pSZprhCdbAqFFbiG3Eov82jU/edit?gid=0#gid=0).
+<br>Click here for a [**Bill Of Materials (B.O.M.)**](https://docs.google.com/spreadsheets/d/1xSJbVjWczSOmo7J0db2pSZprhCdbAqFFbiG3Eov82jU/edit?gid=0#gid=0).
 
 # For More
 
