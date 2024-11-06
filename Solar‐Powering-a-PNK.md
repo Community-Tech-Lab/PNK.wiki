@@ -17,6 +17,7 @@ This 200W/24V solar power system designed by the knowledgeable team at [The Poin
 <br>
 Top-down wiring diagram of a compact PV system design, where the Portable Network Kit (PNK) networking equipment is housed within the same enclosure as the batteries and charge controller. This all-in-one unit layout simplifies installation and protects all components in a single, secure environment, optimizing both space and connectivity for off-grid operation.
 <br>
+<br>
 
 <img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/allinone.png" alt="PNK off-grid solar system (all in one)" width="500" />
 <br>
