@@ -7,7 +7,7 @@ The **MPPT** (Maximum Power Point Tracking) **charge controller** optimizes the 
 
 ![Basic off-grid solar system](https://github.com/Community-Tech-Lab/PNK/blob/main/assets/basicsolarload.png)
 <br>
-<sub> Basic off-grid solar system schematic </sub>
+<sub> Basic diagram of an off-grid solar system.</sub>
 <br>
 
 > [!WARNING]
