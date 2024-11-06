@@ -16,14 +16,13 @@ This 200W/24V solar power system designed by the knowledgeable team at [The Poin
 <br>
 <img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/PNKsolarroof.png" alt="PNK off-grid solar system on roof" width="" />
 <br>
-<br>
-<sub>PV system wiring diagram #2. In this design the PNK is enclosed in a separate enclosure.</sub>
+<sub>A solar-powered PNK built by Community Tech Lab in partnership with the Digital Stewards at The Point.</sub>
 <br>
 Top-down wiring diagram of a compact PV system design, where the Portable Network Kit (PNK) networking equipment is housed within the same enclosure as the batteries and charge controller. This **all-in-one unit** layout simplifies installation and protects all components in a single, secure environment, optimizing both space and connectivity for off-grid operation.
 <br><br>
 <img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/allinone.png" alt="PNK off-grid solar system (all in one)" width="500" />
 <br>
-<sub>A solar-powered PNK built by Community Tech Lab in partnership with the Digital Stewards at The Point.</sub>
+<sub>PV system wiring diagram #1. In this design the PNK is enclosed together with the power electronics.</sub>
 <br>
 <br>
 Top-down wiring diagram of a flexible PV system design, where the Portable Network Kit (PNK) is housed in two separate enclosures from the batteries and charge controller. This setup allows the networking equipment to be installed at a distance from the power electronics, providing greater flexibility in positioning and optimizing connectivity for diverse off-grid applications. To calculate voltage losses over distance, you can use [this calculator](https://www.rapidtables.com/calc/wire/voltage-drop-calculator.html). 
