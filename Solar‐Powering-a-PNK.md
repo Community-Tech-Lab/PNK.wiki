@@ -24,11 +24,10 @@ Top-down wiring diagram of a compact PV system design, where the Portable Networ
 <div align="center"><img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/allinone.png" alt="PNK off-grid solar system (all in one)" width="500" /></div>
 <div align="center"><sub>PV system wiring diagram #1. In this design the PNK is enclosed together with the power electronics.</sub></div>
 <br>
-Top-down wiring diagram of a flexible PV system design, where the Portable Network Kit (PNK) is housed in two separate enclosures from the batteries and charge controller. This setup allows the networking equipment to be installed at a distance from the power electronics, providing greater flexibility in positioning and optimizing connectivity for diverse off-grid applications. To calculate voltage losses over distance, you can use [this calculator](https://www.rapidtables.com/calc/wire/voltage-drop-calculator.html). 
-<br>
+Top-down wiring diagram of a flexible PV system design, where the Portable Network Kit (PNK) is housed in two separate enclosures from the batteries and charge controller. This setup allows the networking equipment to be installed at a distance from the power electronics, providing greater flexibility in positioning and optimizing connectivity for diverse off-grid applications. 
+To calculate voltage losses over distance, you can use [this calculator](https://www.rapidtables.com/calc/wire/voltage-drop-calculator.html). 
 <div align="center"><img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/twoenc.png" alt="PNK off-grid solar system (split unit)" width="600" /></div>
 <div align="center"><sub>PV system wiring diagram #2. In this design the PNK is enclosed in a separate enclosure.</sub></div>
-<br>
 For a spreadsheet B.O.M. [**click here**](https://docs.google.com/spreadsheets/d/1xSJbVjWczSOmo7J0db2pSZprhCdbAqFFbiG3Eov82jU/edit?gid=0#gid=0).
 # For More
 > [!IMPORTANT]
