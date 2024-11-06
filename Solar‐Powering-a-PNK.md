@@ -8,7 +8,8 @@ The **MPPT** (Maximum Power Point Tracking) **charge controller** optimizes the 
 <div align="center"><img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/basicsolarload.png" alt="Basic off-grid solar system" width="" /></div>
 <div align="center"><sub> Basic diagram of an off-grid solar system.</sub></div>
 <br>
-> [!WARNING]
+
+>[!WARNING]
 > **Warning:** _When connecting the components of a solar system, always connect the batteries to the charge controller first, before connecting the PV panel. This ensures the charge controller is properly configured to the battery’s voltage and avoids potential damage to the system._
 
 # Solar-powering a PNK
