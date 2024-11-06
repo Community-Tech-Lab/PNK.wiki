@@ -35,7 +35,6 @@ Top-down wiring diagram of a flexible PV system design, where the Portable Netwo
 <sub>PV system wiring diagram #2. In this design the PNK is enclosed in a separate enclosure.</sub>
 <br>
 <br>
-
 For a spreadsheet B.O.M. [**click here**](https://docs.google.com/spreadsheets/d/1xSJbVjWczSOmo7J0db2pSZprhCdbAqFFbiG3Eov82jU/edit?gid=0#gid=0).
 # For More
 > [!IMPORTANT]
