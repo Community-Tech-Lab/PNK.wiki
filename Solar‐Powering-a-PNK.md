@@ -24,6 +24,7 @@ This 200W/24V solar power system designed by the knowledgeable team at [The Poin
 <br>
 <sub>PV system wiring diagram #2. In this design the PNK is enclosed in a separate enclosure, away from the powering equipment.</sub>
 <br>
+<br>
 
 For a spreadsheet B.O.M. [**click here**](https://docs.google.com/spreadsheets/d/1xSJbVjWczSOmo7J0db2pSZprhCdbAqFFbiG3Eov82jU/edit?gid=0#gid=0).
 
