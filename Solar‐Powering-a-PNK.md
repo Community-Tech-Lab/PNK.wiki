@@ -15,7 +15,7 @@ The **MPPT** (Maximum Power Point Tracking) **charge controller** optimizes the 
 This 200W/24V solar power system designed by the knowledgeable team at [The Point CDC](https://www.thepoint.org/hpcn), in the Bronx, NY, powers the Community Tech Lab Portable Network Kit (PNK) using tailored components to match the specific environmental conditions of Brooklyn, NY. This system accounts for factors such as peak sun hours, system autonomy, and efficient battery configurations, ensuring reliable off-grid connectivity. With a charge controller, PV panel, and precisely calculated battery capacity and system draw, it is designed to provide power to the PNK for 24 hours, even under minimum peak sun hours in New York. This setup powers specific equipment, including the Mikrotik hEX PoE, Nanobeam, AC Mesh, and RaspberryPi 5. 
 <br>
 <br>
-Top-down wiring diagram of a compact PV system design, where the Portable Network Kit (PNK) networking equipment is housed within the same enclosure as the batteries and charge controller. This all-in-one unit layout simplifies installation and protects all components in a single, secure environment, optimizing both space and connectivity for off-grid operation.
+Top-down wiring diagram of a compact PV system design, where the Portable Network Kit (PNK) networking equipment is housed within the same enclosure as the batteries and charge controller. This **all-in-one unit** layout simplifies installation and protects all components in a single, secure environment, optimizing both space and connectivity for off-grid operation.
 <br>
 
 <img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/allinone.png" alt="PNK off-grid solar system (all in one)" width="500" />
@@ -23,7 +23,7 @@ Top-down wiring diagram of a compact PV system design, where the Portable Networ
 <sub>PV system wiring diagram #1. In this design the PNK is enclosed together with the powering equipment.</sub>
 <br>
 <br>
-Top-down wiring diagram of a flexible PV system design, where the Portable Network Kit (PNK) is housed in a separate enclosure from the batteries and charge controller, up to ~40-50ft (to calculate voltage losses you can use [this calculator](https://www.rapidtables.com/calc/wire/voltage-drop-calculator.html)). This setup allows the networking equipment to be installed at a distance from the power electronics, providing greater flexibility in positioning and optimizing connectivity for diverse off-grid applications.
+Top-down wiring diagram of a flexible PV system design, where the Portable Network Kit (PNK) is housed in **two separate enclosures** from the batteries and charge controller, up to ~40-50ft (to calculate voltage losses you can use [this calculator](https://www.rapidtables.com/calc/wire/voltage-drop-calculator.html)). This setup allows the networking equipment to be installed at a distance from the power electronics, providing greater flexibility in positioning and optimizing connectivity for diverse off-grid applications.
 <br>
 <br>
 <img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/twoenc.png" alt="PNK off-grid solar system (split unit)" width="600" />
