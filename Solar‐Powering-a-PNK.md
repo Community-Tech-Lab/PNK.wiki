@@ -18,7 +18,7 @@ This 200W/24V solar power system designed by the knowledgeable team at [The Poin
 <br>
 <sub>PV system wiring diagram #1. In this design the PNK is enclosed together with the powering equipment.</sub>
 <br>
-
+<br>
 
 <img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/twoenc.png" alt="PNK off-grid solar system (split unit)" width="600" />
 <br>
