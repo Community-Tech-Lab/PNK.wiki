@@ -14,15 +14,11 @@ The **MPPT** (Maximum Power Point Tracking) **charge controller** optimizes the 
 
 This 200W/24V solar power system designed by the knowledgeable team at [The Point CDC](https://www.thepoint.org/hpcn), in the Bronx, NY, powers the Community Tech Lab Portable Network Kit (PNK) using tailored components to match the specific environmental conditions of Brooklyn, NY. This system accounts for factors such as peak sun hours, system autonomy, and efficient battery configurations, ensuring reliable off-grid connectivity. With a charge controller, PV panel, and precisely calculated battery capacity and system draw, it is designed to provide power to the PNK for 24 hours, even under minimum peak sun hours in New York. This setup powers specific equipment, including the Mikrotik hEX PoE, Nanobeam, AC Mesh, and RaspberryPi 5. 
 
-<img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/allinone.png" alt="Description" width="400" />
+<img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/allinone.png" alt="PNK off-grid solar system (all in one)" width="400" />
 
-![PNK off-grid solar system (all in one)](https://github.com/Community-Tech-Lab/PNK/blob/main/assets/allinone.png)
-
-
-![PNK off-grid solar system (split unit)](https://github.com/Community-Tech-Lab/PNK/blob/main/assets/twoenc.png)
-
+<img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/twoenc.png" alt="PNK off-grid solar system (split unit)" width="400" />
 <br>
-<sub> PNK solar system wiring diagram </sub>
+<sub> PNK solar system wiring diagrams. </sub>
 <br>
 
 For a spreadsheet B.O.M. [**click here**](https://docs.google.com/spreadsheets/d/1xSJbVjWczSOmo7J0db2pSZprhCdbAqFFbiG3Eov82jU/edit?gid=0#gid=0).
