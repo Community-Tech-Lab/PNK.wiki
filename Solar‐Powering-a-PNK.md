@@ -34,7 +34,11 @@ Top-down wiring diagram of a flexible PV system design, where the Portable Netwo
 
 Plug-and-play systems like GoalZero and GrowWatt offer foldable panels and integrated batteries with built-in charge controllers and inverters, creating a portable, all-in-one solution ideal for temporary installations that require easy setup and mobility over permanent infrastructure. While more expensive, they might be useful options for certain environments and conditions. 
 
+<div align="center"><img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/growatt.png" alt="Growatt integrated system)" width="700" /></div>
+<div align="center"><sub>Turn Key GroWatt System, 200W PV and 2200W Battery, ~$2150</sub></div>
 
+<div align="center"><img src="https://github.com/Community-Tech-Lab/PNK/blob/main/assets/Goalzero.png" alt="GoalZero integrated system)" width="700" /></div>
+<div align="center"><sub>Turn Key Goal Zero System, 200W PV and 1516W Battery, ~$1780</sub></div>
 
 # For More
 
