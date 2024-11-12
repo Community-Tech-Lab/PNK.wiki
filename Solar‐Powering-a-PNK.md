@@ -44,5 +44,5 @@ Plug-and-play systems like [GoalZero](https://goalzero.com/collections/portable-
 > [!IMPORTANT]
 > Different locations and varying networking equipment needs may require adjustments to components, such as PV panel size, battery capacity, and charge controller specifications, to ensure optimal performance and system reliability under specific environmental and operational conditions.
 
-For specific expertise and collaboration on designing and implementing solar-powered systems, please reach out to Jonathan Berenguer and Gilberto Romero at the [Hunts Point Community Network](https://www.thepoint.org/hpcn).  
+For specific expertise and collaboration on designing and implementing solar-powered systems, please reach out to Jonathan Berenguer, Gilberto Romero, and the rest of the knowledgeable team at the [Hunts Point Community Network](https://www.thepoint.org/hpcn).  
 
